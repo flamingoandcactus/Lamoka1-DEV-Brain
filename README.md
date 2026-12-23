@@ -66,13 +66,15 @@ More detailed information can be found [here](SOFTWARE/README.md)
 
 ### Supported languages
 
-- C++ (Arduino framework, `.ino` sketches)
-- MicroPython (Good ol' `.py` application scripts)
+- C++ (Arduino framework/Zephyr RTOS)
+- MicroPython 
+- Rust 
+- Zig 
 
 ### Supported architectures
 
-- ARM Cortex-M33 (C++, MicroPython included)
-- RISC-V Hazard3 (Only C++ included)
+- [ARM Cortex-M33](SOFTWARE/Portal%20Interface%20Engine/ARM-Cortex-M33) (C++, MicroPython, Rust, Zig included)
+- [RISC-V Hazard3](SOFTWARE/Portal%20Interface%20Engine/Hazard3-RISC-V) (C++, Zephyr included)
 
 
 

@@ -1906,7 +1906,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Connector:USB_C_Receptacle_USB2.0_14P"
+		(symbol "Connector:USB_C_Receptacle_USB2.0_16P"
 			(pin_names
 				(offset 1.016)
 			)
@@ -1925,7 +1925,7 @@
 					)
 				)
 			)
-			(property "Value" "USB_C_Receptacle_USB2.0_14P"
+			(property "Value" "USB_C_Receptacle_USB2.0_16P"
 				(at 0 19.685 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1957,7 +1957,7 @@
 					)
 				)
 			)
-			(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
+			(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1990,7 +1990,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_14P_0_0"
+			(symbol "USB_C_Receptacle_USB2.0_16P_0_0"
 				(rectangle
 					(start -0.254 -17.78)
 					(end 0.254 -16.764)
@@ -2079,8 +2079,30 @@
 						(type none)
 					)
 				)
+				(rectangle
+					(start 10.16 -12.446)
+					(end 9.144 -12.954)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 10.16 -14.986)
+					(end 9.144 -15.494)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_14P_0_1"
+			(symbol "USB_C_Receptacle_USB2.0_16P_0_1"
 				(rectangle
 					(start -10.16 17.78)
 					(end 10.16 -17.78)
@@ -2281,7 +2303,7 @@
 					)
 				)
 			)
-			(symbol "USB_C_Receptacle_USB2.0_14P_1_1"
+			(symbol "USB_C_Receptacle_USB2.0_16P_1_1"
 				(pin passive line
 					(at 0 -22.86 90)
 					(length 5.08)
@@ -2365,6 +2387,24 @@
 						)
 					)
 					(number "A7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -12.7 180)
+					(length 5.08)
+					(name "SBU1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "A8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -2495,6 +2535,24 @@
 						)
 					)
 					(number "B7"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at 15.24 -15.24 180)
+					(length 5.08)
+					(name "SBU2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "B8"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -5496,6 +5554,12 @@
 		(uuid "20e01d06-065b-4466-8f11-864d7f23a2eb")
 	)
 	(junction
+		(at 39.37 125.73)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "2100e77c-0e86-4d55-bd56-ec31a7644034")
+	)
+	(junction
 		(at 62.23 44.45)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5532,6 +5596,18 @@
 		(uuid "897b5718-0c65-4af8-8434-35c9f1c7cc8f")
 	)
 	(junction
+		(at 113.03 67.31)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9498be2c-2003-4596-9642-cd9f9e855dd9")
+	)
+	(junction
+		(at 95.25 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "a0131213-a0c0-49e5-a9fc-20abcff296ee")
+	)
+	(junction
 		(at 214.63 62.23)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5561,9 +5637,23 @@
 		(color 0 0 0 0)
 		(uuid "ea13ef88-aea4-4559-aef4-feea77071009")
 	)
+	(junction
+		(at 109.22 85.09)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f711edc9-d0c1-4a8d-bb8c-b34879fd9d48")
+	)
 	(no_connect
 		(at 165.1 82.55)
 		(uuid "0a4f8269-578f-4e99-9d69-515dec9d20f8")
+	)
+	(no_connect
+		(at 57.15 58.42)
+		(uuid "a8f1c2d3-4e5f-4a6b-8c7d-9e0f1a2b3c4d")
+	)
+	(no_connect
+		(at 57.15 60.96)
+		(uuid "b9e2d3c4-5f6a-4b7c-9d8e-0f1a2b3c4d5e")
 	)
 	(no_connect
 		(at 114.3 97.79)
@@ -5777,6 +5867,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 67.31) (xy 114.3 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0ba9a864-5fce-4ae9-ba80-f83b8a112333")
+	)
+	(wire
+		(pts
 			(xy 261.62 151.13) (xy 265.43 151.13)
 		)
 		(stroke
@@ -5807,7 +5907,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 125.73) (xy 38.1 119.38)
+			(xy 39.37 125.73) (xy 39.37 119.38)
 		)
 		(stroke
 			(width 0)
@@ -6037,6 +6137,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 134.62) (xy 39.37 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "350a1f68-37e0-417c-ad9b-e668b8a51e39")
+	)
+	(wire
+		(pts
 			(xy 152.4 43.18) (xy 149.86 43.18)
 		)
 		(stroke
@@ -6157,6 +6267,16 @@
 	)
 	(wire
 		(pts
+			(xy 39.37 127) (xy 39.37 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4744e72b-d54f-40bc-a26e-a54c2c95ce13")
+	)
+	(wire
+		(pts
 			(xy 62.23 44.45) (xy 62.23 45.72)
 		)
 		(stroke
@@ -6257,6 +6377,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 85.09) (xy 97.79 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "53ef1c04-4ad1-480c-a65b-39abcc7958c3")
+	)
+	(wire
+		(pts
 			(xy 138.43 33.02) (xy 139.7 33.02)
 		)
 		(stroke
@@ -6347,7 +6477,7 @@
 	)
 	(wire
 		(pts
-			(xy 92.71 85.09) (xy 97.79 85.09)
+			(xy 92.71 85.09) (xy 95.25 85.09)
 		)
 		(stroke
 			(width 0)
@@ -6477,7 +6607,7 @@
 	)
 	(wire
 		(pts
-			(xy 36.83 125.73) (xy 38.1 125.73)
+			(xy 35.56 125.73) (xy 39.37 125.73)
 		)
 		(stroke
 			(width 0)
@@ -6677,6 +6807,16 @@
 	)
 	(wire
 		(pts
+			(xy 95.25 80.01) (xy 95.25 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "94ab92d7-a2e7-4ef5-8336-0b6311e2c9e1")
+	)
+	(wire
+		(pts
 			(xy 139.7 135.89) (xy 139.7 143.51)
 		)
 		(stroke
@@ -6684,6 +6824,16 @@
 			(type default)
 		)
 		(uuid "962b7899-dc7d-4e5c-9477-f2af2f2e1efc")
+	)
+	(wire
+		(pts
+			(xy 109.22 91.44) (xy 109.22 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "965e6bb7-b3c2-42e5-b763-6fb00f248a05")
 	)
 	(wire
 		(pts
@@ -6807,13 +6957,23 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 85.09) (xy 114.3 85.09)
+			(xy 105.41 85.09) (xy 109.22 85.09)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
 		(uuid "a7c1b98a-90f3-4165-8378-57689f10ed00")
+	)
+	(wire
+		(pts
+			(xy 113.03 63.5) (xy 113.03 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a85505e4-2e75-4687-8b67-36f13a9fc82e")
 	)
 	(wire
 		(pts
@@ -7117,6 +7277,16 @@
 	)
 	(wire
 		(pts
+			(xy 113.03 67.31) (xy 109.22 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d4c31bbd-6940-4b6a-bb63-f9bfe882366c")
+	)
+	(wire
+		(pts
 			(xy 120.65 40.64) (xy 123.19 40.64)
 		)
 		(stroke
@@ -7177,7 +7347,7 @@
 	)
 	(wire
 		(pts
-			(xy 38.1 119.38) (xy 40.64 119.38)
+			(xy 39.37 119.38) (xy 40.64 119.38)
 		)
 		(stroke
 			(width 0)
@@ -7214,16 +7384,6 @@
 			(type default)
 		)
 		(uuid "e3a11d80-c96e-4846-a506-e5041e9c9f4b")
-	)
-	(wire
-		(pts
-			(xy 109.22 67.31) (xy 114.3 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e6572988-3b46-496e-af72-9a074a602594")
 	)
 	(wire
 		(pts
@@ -7314,6 +7474,16 @@
 			(type default)
 		)
 		(uuid "ec8f5056-54f4-46f8-91b0-d0fb9f1053e1")
+	)
+	(wire
+		(pts
+			(xy 109.22 85.09) (xy 114.3 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef2d48b3-4424-49e3-ae17-f239cb13dac9")
 	)
 	(wire
 		(pts
@@ -7816,7 +7986,7 @@
 		(uuid "5e13762e-26cb-4ff8-ae2e-8ee22e451d71")
 	)
 	(label "RUN_N"
-		(at 114.3 67.31 180)
+		(at 113.03 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -7976,7 +8146,7 @@
 		(uuid "8555a70a-5ed7-43d5-b463-79029c582a79")
 	)
 	(label "QSPI_SS_N"
-		(at 114.3 85.09 180)
+		(at 109.22 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8096,7 +8266,7 @@
 		(uuid "9f974d9c-0a3f-47e5-a799-58a0bbe21733")
 	)
 	(label "QSPI_BTN"
-		(at 95.25 85.09 180)
+		(at 95.25 80.01 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8276,7 +8446,7 @@
 		(uuid "cf7da6a9-5b3a-4142-b1b4-3293c3c3bf35")
 	)
 	(label "3V3"
-		(at 36.83 125.73 180)
+		(at 35.56 125.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -8454,16 +8624,6 @@
 			(justify left bottom)
 		)
 		(uuid "fc856938-752f-4b6a-8dca-e48da0f40fa7")
-	)
-	(label "3V3"
-		(at 30.48 124.46 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "fe80c105-1612-44b0-96a4-85dbf6bf46a3")
 	)
 	(global_label "GND"
 		(shape bidirectional)
@@ -9675,7 +9835,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Connector:USB_C_Receptacle_USB2.0_14P")
+		(lib_id "Connector:USB_C_Receptacle_USB2.0_16P")
 		(at 41.91 45.72 0)
 		(unit 1)
 		(body_style 1)
@@ -9696,7 +9856,7 @@
 				)
 			)
 		)
-		(property "Value" "USB_C_Receptacle_USB2.0_14P"
+		(property "Value" "USB_C_Receptacle_USB2.0_16P"
 			(at 41.91 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9728,7 +9888,7 @@
 				)
 			)
 		)
-		(property "Description" "USB 2.0-only 14P Type-C Receptacle connector"
+		(property "Description" "USB 2.0-only 16P Type-C Receptacle connector"
 			(at 41.91 45.72 0)
 			(hide yes)
 			(show_name no)
@@ -9871,6 +10031,12 @@
 		)
 		(pin "A1"
 			(uuid "24190cf3-0ed2-4f37-9dc9-5d9efe72a0f3")
+		)
+		(pin "A8"
+			(uuid "2b7d5e31-8c4a-4f1e-9a2d-3c6b8e1f4a50")
+		)
+		(pin "B8"
+			(uuid "7e3a9c12-4d6f-4b8a-a1e5-9f2c7d4b6e83")
 		)
 		(instances
 			(project "Lamoka1-DEV-board"
@@ -12581,7 +12747,7 @@
 			)
 		)
 		(property "Value" "1k"
-			(at 102.108 87.884 90)
+			(at 103.378 87.63 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13563,7 +13729,7 @@
 	)
 	(symbol
 		(lib_id "Device:C_Polarized")
-		(at 30.48 128.27 0)
+		(at 39.37 130.81 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13573,7 +13739,7 @@
 		(dnp no)
 		(uuid "5caafa7c-d5b6-414a-adbb-23f7b792baed")
 		(property "Reference" "C22"
-			(at 33.02 126.365 0)
+			(at 44.196 129.54 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13583,7 +13749,7 @@
 			)
 		)
 		(property "Value" "22u"
-			(at 33.02 130.175 0)
+			(at 44.196 131.318 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13593,7 +13759,7 @@
 			)
 		)
 		(property "Footprint" "components:CP_EIA-3528-21_Kemet-B"
-			(at 30.48 128.27 0)
+			(at 39.37 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13604,7 +13770,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 30.48 128.27 0)
+			(at 39.37 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13615,7 +13781,7 @@
 			)
 		)
 		(property "Description" "22 uF solid tantalum output capacitor for the AMS1117 3V3 regulator"
-			(at 30.48 128.27 0)
+			(at 39.37 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13626,7 +13792,7 @@
 			)
 		)
 		(property "Test_Access" ""
-			(at 30.48 128.27 0)
+			(at 39.37 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13637,7 +13803,7 @@
 			)
 		)
 		(property "MPN" "TPSB226M016R0400"
-			(at 30.48 128.27 0)
+			(at 39.37 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13648,7 +13814,7 @@
 			)
 		)
 		(property "Manufacturer" "KYOCERA AVX"
-			(at 30.48 128.27 0)
+			(at 39.37 130.81 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13675,7 +13841,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 30.48 132.08 0)
+		(at 39.37 135.89 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -13686,7 +13852,7 @@
 		(fields_autoplaced yes)
 		(uuid "5cda020f-93df-4acc-86aa-1a3873c99f71")
 		(property "Reference" "#PWR043"
-			(at 30.48 138.43 0)
+			(at 39.37 142.24 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13697,7 +13863,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 30.48 135.89 0)
+			(at 39.37 139.7 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -13707,7 +13873,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 30.48 132.08 0)
+			(at 39.37 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13718,7 +13884,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 30.48 132.08 0)
+			(at 39.37 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13729,7 +13895,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 30.48 132.08 0)
+			(at 39.37 135.89 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

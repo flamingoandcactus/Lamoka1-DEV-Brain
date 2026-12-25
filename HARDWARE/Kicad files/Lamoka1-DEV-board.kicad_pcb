@@ -12976,6 +12976,8 @@
 			(size 0.3 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(pinfunction "SBU1")
+			(pintype "bidirectional")
 			(teardrops
 				(best_length_ratio 0.9)
 				(max_length 2)
@@ -13141,6 +13143,8 @@
 			(size 0.3 1.45)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(roundrect_rratio 0.25)
+			(pinfunction "SBU2")
+			(pintype "bidirectional")
 			(teardrops
 				(best_length_ratio 0.9)
 				(max_length 2)
@@ -26174,6 +26178,84 @@
 	(dimension
 		(type orthogonal)
 		(layer "Cmts.User")
+		(uuid "053a28d9-f22e-45cd-b415-8053377a4090")
+		(pts
+			(xy 203.160456 79.12) (xy 203.160456 94.86585)
+		)
+		(height 6)
+		(orientation 1)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(override_value "15.75mm")
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "15.75mm"
+			(at 208.010456 86.992925 90)
+			(layer "Cmts.User")
+			(uuid "053a28d9-f22e-45cd-b415-8053377a4090")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Cmts.User")
+		(uuid "17eaa65e-d2fc-4368-9ab4-dd870c0c92cd")
+		(pts
+			(xy 136.51 109.12) (xy 174.36 109.12)
+		)
+		(height 5)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(override_value "37.85mm")
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "37.85mm"
+			(at 155.435 112.97 0)
+			(layer "Cmts.User")
+			(uuid "17eaa65e-d2fc-4368-9ab4-dd870c0c92cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Cmts.User")
 		(uuid "3f138a68-0224-4db2-bd31-8d1f0af27201")
 		(pts
 			(xy 136.51 79.12) (xy 206.51 79.12)
@@ -26202,6 +26284,45 @@
 			(at 171.51 71.97 0)
 			(layer "Cmts.User")
 			(uuid "3f138a68-0224-4db2-bd31-8d1f0af27201")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+	)
+	(dimension
+		(type orthogonal)
+		(layer "Cmts.User")
+		(uuid "d3466e18-5d0f-4055-8639-8b937bdac658")
+		(pts
+			(xy 136.51 109.12) (xy 202.25 109.12)
+		)
+		(height 10)
+		(orientation 0)
+		(format
+			(prefix "")
+			(suffix "")
+			(units 3)
+			(units_format 0)
+			(precision 4)
+			(override_value "65.74mm")
+			(suppress_zeroes yes)
+		)
+		(style
+			(thickness 0.1)
+			(arrow_length 1.27)
+			(text_position_mode 0)
+			(arrow_direction outward)
+			(extension_height 0.58642)
+			(extension_offset 0.5)
+			(keep_text_aligned yes)
+		)
+		(gr_text "65.74mm"
+			(at 169.38 117.97 0)
+			(layer "Cmts.User")
+			(uuid "d3466e18-5d0f-4055-8639-8b937bdac658")
 			(effects
 				(font
 					(size 1 1)
